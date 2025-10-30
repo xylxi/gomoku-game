@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>五子棋游戏</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>五子棋游戏</h1>
+      <div class="game-info">
+        <div class="status">当前玩家: <span id="current-player">黑方</span></div>
+        <button id="reset-btn">重新开始</button>
+      </div>
+      <canvas id="game-board"></canvas>
+      <div class="instructions">
+        <h3>游戏规则：</h3>
+        <ul>
+          <li>黑方先行，双方轮流下子</li>
+          <li>先在横、竖、斜任一方向形成连续五子者获胜</li>
+          <li>点击棋盘交叉点落子</li>
+        </ul>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
